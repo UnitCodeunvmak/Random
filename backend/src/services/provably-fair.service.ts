@@ -1,4 +1,4 @@
-import crypto from 'crypto';
+import * as crypto from 'crypto';
 export class ProvablyFairService {
     static generateServerSeed = () => crypto.randomBytes(32).toString('hex');
     static hashServerSeed = (s: string) => crypto.createHash('sha256').update(s).digest('hex');

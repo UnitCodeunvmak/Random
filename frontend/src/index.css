@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .neon {
+    --neon-pink: #ff00ff;
+    --neon-cyan: #00ffff;
+  }
+
+  .retro {
+    --neon-pink: #ff0055;
+    --neon-cyan: #00ff00;
+  }
+}
+
+body {
+  @apply bg-slate-950 text-white;
+}

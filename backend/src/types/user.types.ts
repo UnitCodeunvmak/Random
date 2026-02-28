@@ -1,0 +1,64 @@
+export interface UserPermissions {
+    user_can_bet: boolean;
+    user_can_view_leaderboards: boolean;
+    user_can_create_private_rooms: boolean;
+    user_can_chat: boolean;
+    user_can_view_bet_feed: boolean;
+    user_can_receive_daily_bonus: boolean;
+    can_manage_users: boolean;
+    can_audit_logs: boolean;
+    can_adjust_balances: boolean;
+    can_view_all_stats: boolean;
+    can_create_announcements: boolean;
+    can_modify_games: boolean;
+    can_access_admin_panel: boolean;
+    can_view_audit_logs: boolean;
+    can_export_data: boolean;
+    can_manage_achievements: boolean;
+    can_manage_titles: boolean;
+    can_manage_daily_bonus: boolean;
+    can_manage_house_modifiers: boolean;
+    can_view_all_transactions: boolean;
+    can_manage_game_settings: boolean;
+    can_manage_themes: boolean;
+    can_manage_sound_settings: boolean;
+    can_manage_user_roles: boolean;
+    can_ban_users: boolean;
+    can_mute_users: boolean;
+    can_view_ip_addresses: boolean;
+    can_manage_webhooks: boolean;
+    can_view_system_logs: boolean;
+    can_manage_backups: boolean;
+    can_manage_server_settings: boolean;
+    can_run_maintenance: boolean;
+    can_view_performance_metrics: boolean;
+    can_manage_websocket_settings: boolean;
+    can_manage_rate_limits: boolean;
+    can_view_error_logs: boolean;
+    can_manage_testing_tools: boolean;
+    can_manage_feature_flags: boolean;
+    can_manage_api_keys: boolean;
+    can_view_user_details: boolean;
+    can_manage_god_admin_settings: boolean;
+    can_override_timeouts: boolean;
+    can_manage_tournaments: boolean;
+    can_view_compliance_reports: boolean;
+    can_manage_leaderboard_settings: boolean;
+    can_manage_bot_integrations: boolean;
+    can_manage_fraud_alerts: boolean;
+    can_manage_risk_limits: boolean;
+    can_override_balance_checks: boolean;
+    can_manage_notifications: boolean;
+    can_view_private_rooms: boolean;
+    can_delete_messages: boolean;
+}
+
+export interface User extends UserPermissions {
+    id: string;
+    username: string;
+    password_hash: string;
+    balance: number;
+    is_god_admin: boolean;
+    created_at: Date;
+    last_login: Date | null;
+}
